@@ -9,7 +9,7 @@ __pycache__/
 *.pth
 *.pt
 *.ckpt
-
+.vscode
 # Model outputs
 output/
 
