@@ -189,9 +189,9 @@ ergo/
 ```
 
 ## 5. Progress checklist
-- [ ] Phase 0: config annotated, block drawn from memory
-- [ ] Phase 1: RMSNorm
-- [ ] Phase 2: RoPE (+ relative-position test), NoPE understood
+- [✅] Phase 0: config annotated, block drawn from memory
+- [✅] Phase 1: RMSNorm
+- [✅] Phase 2: RoPE (+ relative-position test), NoPE understood
 - [ ] Phase 3: GQA + QK-norm + sliding window + global
 - [ ] Phase 4: ReLU² FFN
 - [ ] Phase 5: Router + MoE + shared expert (loop & vectorized)
