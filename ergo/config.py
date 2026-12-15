@@ -14,3 +14,8 @@ class config:
     num_experts_per_token: int = 8
     moe_routing_method: str = "sigmoid_topk"
     
+    
+    # feed forward network config 
+    hidden_size: int = 8192
+    first_dense_intermediate_size: int = 32768
+    intermediate_size: int = 4096
