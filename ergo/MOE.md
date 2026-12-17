@@ -301,18 +301,6 @@ t4      .   .   .   #
 | Scaling factor | Restores the size lost by averaging, about $\sqrt{k}$ |
 | Fast dispatch | Group tokens by expert, then compute in bulk |
 
-## Code
-
-| File | Contents |
-|---|---|
-| `moe_from_scratch.py` | PyTorch version of all five ideas, with checks |
-| `moe_scenes.py` | Manim scenes that animate each idea |
-
-```bash
-python moe_from_scratch.py
-manim -qh --fps 30 -a moe_scenes.py
-```
-
 ## Papers
 
 - Shazeer et al., 2017, [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](https://arxiv.org/abs/1701.06538)
