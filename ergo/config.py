@@ -19,3 +19,6 @@ class config:
     hidden_size: int = 8192
     first_dense_intermediate_size: int = 32768
     intermediate_size: int = 4096
+
+    # dropout config
+    dropout: float = 0.1  # chance of zeroing each value during training; 0.0 turns it off
