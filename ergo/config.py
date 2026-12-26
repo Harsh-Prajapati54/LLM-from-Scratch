@@ -9,7 +9,7 @@ class config:
     hidden_size: int = 8192                    # size of each token vector, used everywhere
     num_hidden_layers: int = 64                # number of transformer blocks
     num_dense_blocks: int = 1                  # the first block uses a dense FFN, the rest use MoE
-    context_length: int = 1048                 # sequence length used for training and tests
+    context_length: int = 1048576                 # sequence length used for training and tests
     max_position_embeddings: int = 1048576     # longest context the full model supports (1M tokens)
 
     # ---------------- Attention ----------------
