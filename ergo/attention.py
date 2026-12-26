@@ -46,7 +46,7 @@ class GroupedQueryAttention(nn.Module):
 
     def apply_rope(self, x):
         # my RoPE expects (T, b, heads, head_dim), attention uses (b, heads, T, head_dim)
-        return self.rope(x.permute(2, 0, 1, 3)).permute(1, 2, 0, 3)
+        return self.rope(x.permute(2, 0, 1, 3)).permute(1, 2, 0, 3).to(x.dtype)   # RoPE's cos/sin are float32; go back to v's dtype
 
     def sliding_window_mask(self, T, device):
         # True = may attend: key j is not in the future (j <= i) and at most window - 1 tokens back
