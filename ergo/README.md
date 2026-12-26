@@ -6,7 +6,9 @@ I built it one block at a time to understand how a modern frontier-scale LLM is 
 
 > **Scope:** this is an architecture study, not a trained model. There are no pretrained weights, and a few details are inferred (see [What is inferred](#what-is-inferred)).
 
-![Ergo architecture](architecture.svg)
+![Ergo architecture diagram](../docs/architecture/ergo_architecture_light.svg)
+
+The diagram shows the whole model, one Ergo block, grouped-query attention, the MoE layer and the inside of an expert, with tensor shapes and parameter counts. A dark version and PNG copies are in [`docs/architecture`](../docs/architecture/).
 
 ## Highlights
 
@@ -40,6 +42,7 @@ I built it one block at a time to understand how a modern frontier-scale LLM is 
 | [`RoPE.py`](RoPE.py), [`NORM.py`](NORM.py), [`Activation.py`](Activation.py) | rotary embeddings, RMSNorm and LayerNorm, ReLU and ReLU² |
 | [`MOE.md`](MOE.md), [`Attention.md`](Attention.md), [`RoPE_README.md`](RoPE_README.md) | my notes explaining the maths behind each part |
 | [`PLAN.md`](PLAN.md) | the learning plan this project follows |
+| [`docs/architecture`](../docs/architecture/) | the architecture diagram, light and dark, as SVG and PNG |
 
 ## Run it
 
@@ -99,4 +102,4 @@ Training, a KV cache for generation, MXFP4 quantisation and multi-GPU expert par
 - GQA ([arXiv:2305.13245](https://arxiv.org/abs/2305.13245)), RoFormer / RoPE ([arXiv:2104.09864](https://arxiv.org/abs/2104.09864)), NoPE ([arXiv:2305.19466](https://arxiv.org/abs/2305.19466))
 - Primer, the origin of ReLU² ([arXiv:2109.08668](https://arxiv.org/abs/2109.08668))
 
-The diagram above was drawn for this project.
+The architecture diagram was drawn for this project from the code in this folder: every size on it comes from `config.py`.
